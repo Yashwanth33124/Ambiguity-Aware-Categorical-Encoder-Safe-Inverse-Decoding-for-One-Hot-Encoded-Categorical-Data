@@ -1,0 +1,8017 @@
+{
+  "condition_results": [
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "binary|drop=None|unknown=error|sparse=False",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "None",
+      "error": "ValueError: Found unknown categories ['fish'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "binary|drop=None|unknown=error|sparse=True",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "None",
+      "error": "ValueError: Found unknown categories ['fish'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": [
+        null
+      ],
+      "actual_unknown_warning": false,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 3,
+        "true_positive": 0
+      },
+      "condition": "binary|drop=None|unknown=ignore|sparse=False",
+      "condition_status": "contract_conformant",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "None",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        null
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        null
+      ],
+      "actual_unknown_warning": false,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 3,
+        "true_positive": 0
+      },
+      "condition": "binary|drop=None|unknown=ignore|sparse=True",
+      "condition_status": "contract_conformant",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "None",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        null
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        null
+      ],
+      "actual_unknown_warning": false,
+      "condition": "binary|drop=None|unknown=infrequent_if_exist|sparse=False",
+      "condition_status": "contract_conformant",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "None",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        null
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        null
+      ],
+      "actual_unknown_warning": false,
+      "condition": "binary|drop=None|unknown=infrequent_if_exist|sparse=True",
+      "condition_status": "contract_conformant",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "None",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        null
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        null
+      ],
+      "actual_unknown_warning": true,
+      "condition": "binary|drop=None|unknown=warn|sparse=False",
+      "condition_status": "contract_conformant",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "None",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        null
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        null
+      ],
+      "actual_unknown_warning": true,
+      "condition": "binary|drop=None|unknown=warn|sparse=True",
+      "condition_status": "contract_conformant",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "None",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        null
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "binary|drop=first|unknown=error|sparse=False",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "first",
+      "error": "ValueError: Found unknown categories ['fish'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "binary|drop=first|unknown=error|sparse=True",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "first",
+      "error": "ValueError: Found unknown categories ['fish'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": [
+        "cat"
+      ],
+      "actual_unknown_warning": true,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 1,
+        "true_positive": 2
+      },
+      "condition": "binary|drop=first|unknown=ignore|sparse=False",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "first",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 1,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "cat"
+      ],
+      "unknown_encoded": [
+        [
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "cat"
+      ],
+      "actual_unknown_warning": true,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 1,
+        "true_positive": 2
+      },
+      "condition": "binary|drop=first|unknown=ignore|sparse=True",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "first",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 1,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "cat"
+      ],
+      "unknown_encoded": [
+        [
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "cat"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "binary|drop=first|unknown=infrequent_if_exist|sparse=False",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "first",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "cat"
+      ],
+      "unknown_encoded": [
+        [
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "cat"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "binary|drop=first|unknown=infrequent_if_exist|sparse=True",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "first",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "cat"
+      ],
+      "unknown_encoded": [
+        [
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "cat"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "binary|drop=first|unknown=warn|sparse=False",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "first",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "cat"
+      ],
+      "unknown_encoded": [
+        [
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "cat"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "binary|drop=first|unknown=warn|sparse=True",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "first",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "cat"
+      ],
+      "unknown_encoded": [
+        [
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "binary|drop=if_binary|unknown=error|sparse=False",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "if_binary",
+      "error": "ValueError: Found unknown categories ['fish'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "binary|drop=if_binary|unknown=error|sparse=True",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "if_binary",
+      "error": "ValueError: Found unknown categories ['fish'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": [
+        "cat"
+      ],
+      "actual_unknown_warning": true,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 1,
+        "true_positive": 2
+      },
+      "condition": "binary|drop=if_binary|unknown=ignore|sparse=False",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "if_binary",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 1,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "cat"
+      ],
+      "unknown_encoded": [
+        [
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "cat"
+      ],
+      "actual_unknown_warning": true,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 1,
+        "true_positive": 2
+      },
+      "condition": "binary|drop=if_binary|unknown=ignore|sparse=True",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "if_binary",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 1,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "cat"
+      ],
+      "unknown_encoded": [
+        [
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "cat"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "binary|drop=if_binary|unknown=infrequent_if_exist|sparse=False",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "if_binary",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "cat"
+      ],
+      "unknown_encoded": [
+        [
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "cat"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "binary|drop=if_binary|unknown=infrequent_if_exist|sparse=True",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "if_binary",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "cat"
+      ],
+      "unknown_encoded": [
+        [
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "cat"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "binary|drop=if_binary|unknown=warn|sparse=False",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "if_binary",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "cat"
+      ],
+      "unknown_encoded": [
+        [
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "cat"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "binary|drop=if_binary|unknown=warn|sparse=True",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "if_binary",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "cat"
+      ],
+      "unknown_encoded": [
+        [
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "binary|drop=explicit|unknown=error|sparse=False",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "explicit",
+      "error": "ValueError: Found unknown categories ['fish'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "binary|drop=explicit|unknown=error|sparse=True",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "explicit",
+      "error": "ValueError: Found unknown categories ['fish'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": [
+        "cat"
+      ],
+      "actual_unknown_warning": true,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 1,
+        "true_positive": 2
+      },
+      "condition": "binary|drop=explicit|unknown=ignore|sparse=False",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "explicit",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 1,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "cat"
+      ],
+      "unknown_encoded": [
+        [
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "cat"
+      ],
+      "actual_unknown_warning": true,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 1,
+        "true_positive": 2
+      },
+      "condition": "binary|drop=explicit|unknown=ignore|sparse=True",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "explicit",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 1,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "cat"
+      ],
+      "unknown_encoded": [
+        [
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "cat"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "binary|drop=explicit|unknown=infrequent_if_exist|sparse=False",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "explicit",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "cat"
+      ],
+      "unknown_encoded": [
+        [
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "cat"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "binary|drop=explicit|unknown=infrequent_if_exist|sparse=True",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "explicit",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "cat"
+      ],
+      "unknown_encoded": [
+        [
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "cat"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "binary|drop=explicit|unknown=warn|sparse=False",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "explicit",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "cat"
+      ],
+      "unknown_encoded": [
+        [
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "cat"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "binary|drop=explicit|unknown=warn|sparse=True",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "binary",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "explicit",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "cat"
+        ],
+        [
+          "dog"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "cat"
+      ],
+      "unknown_encoded": [
+        [
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "fish"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "multi_category|drop=None|unknown=error|sparse=False",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "None",
+      "error": "ValueError: Found unknown categories ['epsilon'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 3,
+      "known_round_trip_scored": 3,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "multi_category|drop=None|unknown=error|sparse=True",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "None",
+      "error": "ValueError: Found unknown categories ['epsilon'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 3,
+      "known_round_trip_scored": 3,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": [
+        null
+      ],
+      "actual_unknown_warning": false,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 4,
+        "true_positive": 0
+      },
+      "condition": "multi_category|drop=None|unknown=ignore|sparse=False",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "None",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 3,
+      "known_round_trip_scored": 3,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        null
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        null
+      ],
+      "actual_unknown_warning": false,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 4,
+        "true_positive": 0
+      },
+      "condition": "multi_category|drop=None|unknown=ignore|sparse=True",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "None",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 3,
+      "known_round_trip_scored": 3,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        null
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "actual_unknown_warning": false,
+      "condition": "multi_category|drop=None|unknown=infrequent_if_exist|sparse=False",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "None",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "infrequent_sklearn"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "actual_unknown_warning": false,
+      "condition": "multi_category|drop=None|unknown=infrequent_if_exist|sparse=True",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "None",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "infrequent_sklearn"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": "ValueError: Samples [0] can not be inverted when drop=None and handle_unknown='error' because they contain all zeros",
+      "actual_unknown_warning": true,
+      "condition": "multi_category|drop=None|unknown=warn|sparse=False",
+      "condition_status": "documented_contract_failure",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "None",
+      "error": "ValueError: Samples [0] can not be inverted when drop=None and handle_unknown='error' because they contain all zeros",
+      "expected_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "infrequent_sklearn"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": null,
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "error",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": "ValueError: Samples [0] can not be inverted when drop=None and handle_unknown='error' because they contain all zeros",
+      "actual_unknown_warning": true,
+      "condition": "multi_category|drop=None|unknown=warn|sparse=True",
+      "condition_status": "documented_contract_failure",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "None",
+      "error": "ValueError: Samples [0] can not be inverted when drop=None and handle_unknown='error' because they contain all zeros",
+      "expected_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "infrequent_sklearn"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": null,
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "error",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "multi_category|drop=first|unknown=error|sparse=False",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "first",
+      "error": "ValueError: Found unknown categories ['epsilon'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 3,
+      "known_round_trip_scored": 3,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "multi_category|drop=first|unknown=error|sparse=True",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "first",
+      "error": "ValueError: Found unknown categories ['epsilon'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 3,
+      "known_round_trip_scored": 3,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": [
+        "alpha"
+      ],
+      "actual_unknown_warning": true,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 2,
+        "true_positive": 2
+      },
+      "condition": "multi_category|drop=first|unknown=ignore|sparse=False",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "first",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 3,
+      "known_round_trip_scored": 3,
+      "misdecoded_unknown_cells": 1,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "alpha"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "alpha"
+      ],
+      "actual_unknown_warning": true,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 2,
+        "true_positive": 2
+      },
+      "condition": "multi_category|drop=first|unknown=ignore|sparse=True",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "first",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 3,
+      "known_round_trip_scored": 3,
+      "misdecoded_unknown_cells": 1,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "alpha"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_category|drop=first|unknown=infrequent_if_exist|sparse=False",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "first",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "infrequent_sklearn"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_category|drop=first|unknown=infrequent_if_exist|sparse=True",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "first",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "infrequent_sklearn"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "alpha"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_category|drop=first|unknown=warn|sparse=False",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "first",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "infrequent_sklearn"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "alpha"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "alpha"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_category|drop=first|unknown=warn|sparse=True",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "first",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "infrequent_sklearn"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "alpha"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "multi_category|drop=if_binary|unknown=error|sparse=False",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "if_binary",
+      "error": "ValueError: Found unknown categories ['epsilon'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 3,
+      "known_round_trip_scored": 3,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "multi_category|drop=if_binary|unknown=error|sparse=True",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "if_binary",
+      "error": "ValueError: Found unknown categories ['epsilon'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 3,
+      "known_round_trip_scored": 3,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": [
+        null
+      ],
+      "actual_unknown_warning": true,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 4,
+        "true_positive": 0
+      },
+      "condition": "multi_category|drop=if_binary|unknown=ignore|sparse=False",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "if_binary",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 3,
+      "known_round_trip_scored": 3,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        null
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        null
+      ],
+      "actual_unknown_warning": true,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 4,
+        "true_positive": 0
+      },
+      "condition": "multi_category|drop=if_binary|unknown=ignore|sparse=True",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "if_binary",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 3,
+      "known_round_trip_scored": 3,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        null
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_category|drop=if_binary|unknown=infrequent_if_exist|sparse=False",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "if_binary",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "infrequent_sklearn"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_category|drop=if_binary|unknown=infrequent_if_exist|sparse=True",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "if_binary",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "infrequent_sklearn"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": "ValueError: shape mismatch: value array of shape (1,3) could not be broadcast to indexing result of shape (1,)",
+      "actual_unknown_warning": true,
+      "condition": "multi_category|drop=if_binary|unknown=warn|sparse=False",
+      "condition_status": "documented_contract_failure",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "if_binary",
+      "error": "ValueError: shape mismatch: value array of shape (1,3) could not be broadcast to indexing result of shape (1,)",
+      "expected_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "infrequent_sklearn"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": null,
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "error",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": "ValueError: shape mismatch: value array of shape (1,3) could not be broadcast to indexing result of shape (1,)",
+      "actual_unknown_warning": true,
+      "condition": "multi_category|drop=if_binary|unknown=warn|sparse=True",
+      "condition_status": "documented_contract_failure",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "if_binary",
+      "error": "ValueError: shape mismatch: value array of shape (1,3) could not be broadcast to indexing result of shape (1,)",
+      "expected_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "infrequent_sklearn"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": null,
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "error",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "multi_category|drop=explicit|unknown=error|sparse=False",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "explicit",
+      "error": "ValueError: Found unknown categories ['epsilon'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 3,
+      "known_round_trip_scored": 3,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "multi_category|drop=explicit|unknown=error|sparse=True",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "explicit",
+      "error": "ValueError: Found unknown categories ['epsilon'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 3,
+      "known_round_trip_scored": 3,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": [
+        "alpha"
+      ],
+      "actual_unknown_warning": true,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 2,
+        "true_positive": 2
+      },
+      "condition": "multi_category|drop=explicit|unknown=ignore|sparse=False",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "explicit",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 3,
+      "known_round_trip_scored": 3,
+      "misdecoded_unknown_cells": 1,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "alpha"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "alpha"
+      ],
+      "actual_unknown_warning": true,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 2,
+        "true_positive": 2
+      },
+      "condition": "multi_category|drop=explicit|unknown=ignore|sparse=True",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "explicit",
+      "error": null,
+      "expected_unknown_decoded": [
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 3,
+      "known_round_trip_scored": 3,
+      "misdecoded_unknown_cells": 1,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "alpha"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_category|drop=explicit|unknown=infrequent_if_exist|sparse=False",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "explicit",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "infrequent_sklearn"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_category|drop=explicit|unknown=infrequent_if_exist|sparse=True",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 1,
+      "documented_unknown_cells_scored": 1,
+      "drop": "explicit",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "infrequent_sklearn"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "alpha"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_category|drop=explicit|unknown=warn|sparse=False",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "explicit",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "infrequent_sklearn"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "alpha"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "alpha"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_category|drop=explicit|unknown=warn|sparse=True",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "multi_category",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 1,
+      "drop": "explicit",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "infrequent_sklearn"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gamma"
+        ]
+      ],
+      "known_round_trip_correct": 2,
+      "known_round_trip_scored": 2,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "alpha"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "epsilon"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "multi_column|drop=None|unknown=error|sparse=False",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "None",
+      "error": "ValueError: Found unknown categories ['purple'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform",
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 6,
+      "known_round_trip_scored": 6,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "multi_column|drop=None|unknown=error|sparse=True",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "None",
+      "error": "ValueError: Found unknown categories ['purple'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform",
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 6,
+      "known_round_trip_scored": 6,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": [
+        null,
+        null
+      ],
+      "actual_unknown_warning": false,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 8,
+        "true_positive": 0
+      },
+      "condition": "multi_column|drop=None|unknown=ignore|sparse=False",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "None",
+      "error": null,
+      "expected_unknown_decoded": [
+        null,
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 6,
+      "known_round_trip_scored": 6,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        null,
+        null
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        null,
+        null
+      ],
+      "actual_unknown_warning": false,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 8,
+        "true_positive": 0
+      },
+      "condition": "multi_column|drop=None|unknown=ignore|sparse=True",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "None",
+      "error": null,
+      "expected_unknown_decoded": [
+        null,
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 6,
+      "known_round_trip_scored": 6,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        null,
+        null
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "actual_unknown_warning": false,
+      "condition": "multi_column|drop=None|unknown=infrequent_if_exist|sparse=False",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "None",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "infrequent_sklearn",
+          "infrequent_sklearn"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 4,
+      "known_round_trip_scored": 4,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "actual_unknown_warning": false,
+      "condition": "multi_column|drop=None|unknown=infrequent_if_exist|sparse=True",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "None",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "infrequent_sklearn",
+          "infrequent_sklearn"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 4,
+      "known_round_trip_scored": 4,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": "ValueError: Samples [0] can not be inverted when drop=None and handle_unknown='error' because they contain all zeros",
+      "actual_unknown_warning": true,
+      "condition": "multi_column|drop=None|unknown=warn|sparse=False",
+      "condition_status": "documented_contract_failure",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 2,
+      "drop": "None",
+      "error": "ValueError: Samples [0] can not be inverted when drop=None and handle_unknown='error' because they contain all zeros",
+      "expected_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "infrequent_sklearn",
+          "infrequent_sklearn"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 4,
+      "known_round_trip_scored": 4,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": null,
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "error",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": "ValueError: Samples [0] can not be inverted when drop=None and handle_unknown='error' because they contain all zeros",
+      "actual_unknown_warning": true,
+      "condition": "multi_column|drop=None|unknown=warn|sparse=True",
+      "condition_status": "documented_contract_failure",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 2,
+      "drop": "None",
+      "error": "ValueError: Samples [0] can not be inverted when drop=None and handle_unknown='error' because they contain all zeros",
+      "expected_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "infrequent_sklearn",
+          "infrequent_sklearn"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 4,
+      "known_round_trip_scored": 4,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": null,
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "error",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "multi_column|drop=first|unknown=error|sparse=False",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "first",
+      "error": "ValueError: Found unknown categories ['purple'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform",
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 6,
+      "known_round_trip_scored": 6,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "multi_column|drop=first|unknown=error|sparse=True",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "first",
+      "error": "ValueError: Found unknown categories ['purple'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform",
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 6,
+      "known_round_trip_scored": 6,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": [
+        "blue",
+        "L"
+      ],
+      "actual_unknown_warning": true,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 4,
+        "true_positive": 4
+      },
+      "condition": "multi_column|drop=first|unknown=ignore|sparse=False",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 2,
+      "drop": "first",
+      "error": null,
+      "expected_unknown_decoded": [
+        null,
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 6,
+      "known_round_trip_scored": 6,
+      "misdecoded_unknown_cells": 2,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "blue",
+        "L"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "blue",
+        "L"
+      ],
+      "actual_unknown_warning": true,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 4,
+        "true_positive": 4
+      },
+      "condition": "multi_column|drop=first|unknown=ignore|sparse=True",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 2,
+      "drop": "first",
+      "error": null,
+      "expected_unknown_decoded": [
+        null,
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 6,
+      "known_round_trip_scored": 6,
+      "misdecoded_unknown_cells": 2,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "blue",
+        "L"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_column|drop=first|unknown=infrequent_if_exist|sparse=False",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "first",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "infrequent_sklearn",
+          "infrequent_sklearn"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 4,
+      "known_round_trip_scored": 4,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_column|drop=first|unknown=infrequent_if_exist|sparse=True",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "first",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "infrequent_sklearn",
+          "infrequent_sklearn"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 4,
+      "known_round_trip_scored": 4,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "blue",
+        "M"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_column|drop=first|unknown=warn|sparse=False",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 2,
+      "drop": "first",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "infrequent_sklearn",
+          "infrequent_sklearn"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 4,
+      "known_round_trip_scored": 4,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "blue",
+        "M"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "blue",
+        "M"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_column|drop=first|unknown=warn|sparse=True",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 2,
+      "drop": "first",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "infrequent_sklearn",
+          "infrequent_sklearn"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 4,
+      "known_round_trip_scored": 4,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "blue",
+        "M"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "multi_column|drop=if_binary|unknown=error|sparse=False",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "if_binary",
+      "error": "ValueError: Found unknown categories ['purple'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform",
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 6,
+      "known_round_trip_scored": 6,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "multi_column|drop=if_binary|unknown=error|sparse=True",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "if_binary",
+      "error": "ValueError: Found unknown categories ['purple'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform",
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 6,
+      "known_round_trip_scored": 6,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": [
+        null,
+        null
+      ],
+      "actual_unknown_warning": true,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 8,
+        "true_positive": 0
+      },
+      "condition": "multi_column|drop=if_binary|unknown=ignore|sparse=False",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "if_binary",
+      "error": null,
+      "expected_unknown_decoded": [
+        null,
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 6,
+      "known_round_trip_scored": 6,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        null,
+        null
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        null,
+        null
+      ],
+      "actual_unknown_warning": true,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 8,
+        "true_positive": 0
+      },
+      "condition": "multi_column|drop=if_binary|unknown=ignore|sparse=True",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "if_binary",
+      "error": null,
+      "expected_unknown_decoded": [
+        null,
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 6,
+      "known_round_trip_scored": 6,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        null,
+        null
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_column|drop=if_binary|unknown=infrequent_if_exist|sparse=False",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "if_binary",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "infrequent_sklearn",
+          "infrequent_sklearn"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 4,
+      "known_round_trip_scored": 4,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_column|drop=if_binary|unknown=infrequent_if_exist|sparse=True",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "if_binary",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "infrequent_sklearn",
+          "infrequent_sklearn"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 4,
+      "known_round_trip_scored": 4,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": "ValueError: shape mismatch: value array of shape (1,3) could not be broadcast to indexing result of shape (1,)",
+      "actual_unknown_warning": true,
+      "condition": "multi_column|drop=if_binary|unknown=warn|sparse=False",
+      "condition_status": "documented_contract_failure",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 2,
+      "drop": "if_binary",
+      "error": "ValueError: shape mismatch: value array of shape (1,3) could not be broadcast to indexing result of shape (1,)",
+      "expected_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "infrequent_sklearn",
+          "infrequent_sklearn"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 4,
+      "known_round_trip_scored": 4,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": null,
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "error",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": "ValueError: shape mismatch: value array of shape (1,3) could not be broadcast to indexing result of shape (1,)",
+      "actual_unknown_warning": true,
+      "condition": "multi_column|drop=if_binary|unknown=warn|sparse=True",
+      "condition_status": "documented_contract_failure",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 2,
+      "drop": "if_binary",
+      "error": "ValueError: shape mismatch: value array of shape (1,3) could not be broadcast to indexing result of shape (1,)",
+      "expected_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "infrequent_sklearn",
+          "infrequent_sklearn"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 4,
+      "known_round_trip_scored": 4,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": null,
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "error",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "multi_column|drop=explicit|unknown=error|sparse=False",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "explicit",
+      "error": "ValueError: Found unknown categories ['purple'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform",
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 6,
+      "known_round_trip_scored": 6,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": null,
+      "actual_unknown_warning": false,
+      "condition": "multi_column|drop=explicit|unknown=error|sparse=True",
+      "condition_status": "expected_transform_rejection",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "explicit",
+      "error": "ValueError: Found unknown categories ['purple'] in column 0 during transform",
+      "expected_unknown_decoded": [
+        "ValueError during transform",
+        "ValueError during transform"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "error",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 6,
+      "known_round_trip_scored": 6,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": null,
+      "unknown_encoded": null,
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "not_run",
+      "unknown_transform": "expected_error"
+    },
+    {
+      "actual_unknown_decoded": [
+        "blue",
+        "M"
+      ],
+      "actual_unknown_warning": true,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 4,
+        "true_positive": 4
+      },
+      "condition": "multi_column|drop=explicit|unknown=ignore|sparse=False",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 2,
+      "drop": "explicit",
+      "error": null,
+      "expected_unknown_decoded": [
+        null,
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 6,
+      "known_round_trip_scored": 6,
+      "misdecoded_unknown_cells": 2,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "blue",
+        "M"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "blue",
+        "M"
+      ],
+      "actual_unknown_warning": true,
+      "ambiguity_confusion": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 4,
+        "true_positive": 4
+      },
+      "condition": "multi_column|drop=explicit|unknown=ignore|sparse=True",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 2,
+      "drop": "explicit",
+      "error": null,
+      "expected_unknown_decoded": [
+        null,
+        null
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "ignore",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 6,
+      "known_round_trip_scored": 6,
+      "misdecoded_unknown_cells": 2,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "blue",
+        "M"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_column|drop=explicit|unknown=infrequent_if_exist|sparse=False",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "explicit",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "infrequent_sklearn",
+          "infrequent_sklearn"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 4,
+      "known_round_trip_scored": 4,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_column|drop=explicit|unknown=infrequent_if_exist|sparse=True",
+      "condition_status": "contract_conformant",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 2,
+      "documented_unknown_cells_scored": 2,
+      "drop": "explicit",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": false,
+      "fit_ok": true,
+      "handle_unknown": "infrequent_if_exist",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "infrequent_sklearn",
+          "infrequent_sklearn"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 4,
+      "known_round_trip_scored": 4,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "blue",
+        "M"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_column|drop=explicit|unknown=warn|sparse=False",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 2,
+      "drop": "explicit",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "infrequent_sklearn",
+          "infrequent_sklearn"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 4,
+      "known_round_trip_scored": 4,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": false,
+      "unknown_decoded": [
+        "blue",
+        "M"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    },
+    {
+      "actual_unknown_decoded": [
+        "blue",
+        "M"
+      ],
+      "actual_unknown_warning": true,
+      "condition": "multi_column|drop=explicit|unknown=warn|sparse=True",
+      "condition_status": "documented_contract_mismatch",
+      "dataset": "multi_column",
+      "documented_unknown_cells_correct": 0,
+      "documented_unknown_cells_scored": 2,
+      "drop": "explicit",
+      "error": null,
+      "expected_unknown_decoded": [
+        "infrequent_sklearn",
+        "infrequent_sklearn"
+      ],
+      "expected_unknown_warning": true,
+      "fit_ok": true,
+      "handle_unknown": "warn",
+      "known_decoded": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "infrequent_sklearn",
+          "infrequent_sklearn"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "known_inputs": [
+        [
+          "blue",
+          "M"
+        ],
+        [
+          "green",
+          "L"
+        ],
+        [
+          "red",
+          "S"
+        ]
+      ],
+      "known_round_trip_correct": 4,
+      "known_round_trip_scored": 4,
+      "misdecoded_unknown_cells": 0,
+      "sparse_output": true,
+      "unknown_decoded": [
+        "blue",
+        "M"
+      ],
+      "unknown_encoded": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "unknown_input": [
+        [
+          "purple",
+          "XL"
+        ]
+      ],
+      "unknown_inverse_status": "decoded",
+      "unknown_transform": "encoded"
+    }
+  ],
+  "confusion_counts": {
+    "ambiguity_false_negative": 0,
+    "ambiguity_false_positive": 0,
+    "ambiguity_true_negative": 84,
+    "ambiguity_true_positive": 36
+  },
+  "failure_log": {
+    "expected_unknown_transform_rejections": [
+      {
+        "condition": "binary|drop=None|unknown=error|sparse=False",
+        "reason": "Found unknown categories ['fish'] in column 0 during transform"
+      },
+      {
+        "condition": "binary|drop=None|unknown=error|sparse=True",
+        "reason": "Found unknown categories ['fish'] in column 0 during transform"
+      },
+      {
+        "condition": "binary|drop=first|unknown=error|sparse=False",
+        "reason": "Found unknown categories ['fish'] in column 0 during transform"
+      },
+      {
+        "condition": "binary|drop=first|unknown=error|sparse=True",
+        "reason": "Found unknown categories ['fish'] in column 0 during transform"
+      },
+      {
+        "condition": "binary|drop=if_binary|unknown=error|sparse=False",
+        "reason": "Found unknown categories ['fish'] in column 0 during transform"
+      },
+      {
+        "condition": "binary|drop=if_binary|unknown=error|sparse=True",
+        "reason": "Found unknown categories ['fish'] in column 0 during transform"
+      },
+      {
+        "condition": "binary|drop=explicit|unknown=error|sparse=False",
+        "reason": "Found unknown categories ['fish'] in column 0 during transform"
+      },
+      {
+        "condition": "binary|drop=explicit|unknown=error|sparse=True",
+        "reason": "Found unknown categories ['fish'] in column 0 during transform"
+      },
+      {
+        "condition": "multi_category|drop=None|unknown=error|sparse=False",
+        "reason": "Found unknown categories ['epsilon'] in column 0 during transform"
+      },
+      {
+        "condition": "multi_category|drop=None|unknown=error|sparse=True",
+        "reason": "Found unknown categories ['epsilon'] in column 0 during transform"
+      },
+      {
+        "condition": "multi_category|drop=first|unknown=error|sparse=False",
+        "reason": "Found unknown categories ['epsilon'] in column 0 during transform"
+      },
+      {
+        "condition": "multi_category|drop=first|unknown=error|sparse=True",
+        "reason": "Found unknown categories ['epsilon'] in column 0 during transform"
+      },
+      {
+        "condition": "multi_category|drop=if_binary|unknown=error|sparse=False",
+        "reason": "Found unknown categories ['epsilon'] in column 0 during transform"
+      },
+      {
+        "condition": "multi_category|drop=if_binary|unknown=error|sparse=True",
+        "reason": "Found unknown categories ['epsilon'] in column 0 during transform"
+      },
+      {
+        "condition": "multi_category|drop=explicit|unknown=error|sparse=False",
+        "reason": "Found unknown categories ['epsilon'] in column 0 during transform"
+      },
+      {
+        "condition": "multi_category|drop=explicit|unknown=error|sparse=True",
+        "reason": "Found unknown categories ['epsilon'] in column 0 during transform"
+      },
+      {
+        "condition": "multi_column|drop=None|unknown=error|sparse=False",
+        "reason": "Found unknown categories ['purple'] in column 0 during transform"
+      },
+      {
+        "condition": "multi_column|drop=None|unknown=error|sparse=True",
+        "reason": "Found unknown categories ['purple'] in column 0 during transform"
+      },
+      {
+        "condition": "multi_column|drop=first|unknown=error|sparse=False",
+        "reason": "Found unknown categories ['purple'] in column 0 during transform"
+      },
+      {
+        "condition": "multi_column|drop=first|unknown=error|sparse=True",
+        "reason": "Found unknown categories ['purple'] in column 0 during transform"
+      },
+      {
+        "condition": "multi_column|drop=if_binary|unknown=error|sparse=False",
+        "reason": "Found unknown categories ['purple'] in column 0 during transform"
+      },
+      {
+        "condition": "multi_column|drop=if_binary|unknown=error|sparse=True",
+        "reason": "Found unknown categories ['purple'] in column 0 during transform"
+      },
+      {
+        "condition": "multi_column|drop=explicit|unknown=error|sparse=False",
+        "reason": "Found unknown categories ['purple'] in column 0 during transform"
+      },
+      {
+        "condition": "multi_column|drop=explicit|unknown=error|sparse=True",
+        "reason": "Found unknown categories ['purple'] in column 0 during transform"
+      }
+    ],
+    "observed_documented_contract_failures": [
+      {
+        "actual": "['cat']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "binary|drop=first|unknown=ignore|sparse=False",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['cat']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "binary|drop=first|unknown=ignore|sparse=True",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['cat']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "binary|drop=first|unknown=infrequent_if_exist|sparse=False",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['cat']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "binary|drop=first|unknown=infrequent_if_exist|sparse=True",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['cat']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "binary|drop=first|unknown=warn|sparse=False",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['cat']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "binary|drop=first|unknown=warn|sparse=True",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['cat']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "binary|drop=if_binary|unknown=ignore|sparse=False",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['cat']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "binary|drop=if_binary|unknown=ignore|sparse=True",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['cat']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "binary|drop=if_binary|unknown=infrequent_if_exist|sparse=False",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['cat']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "binary|drop=if_binary|unknown=infrequent_if_exist|sparse=True",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['cat']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "binary|drop=if_binary|unknown=warn|sparse=False",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['cat']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "binary|drop=if_binary|unknown=warn|sparse=True",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['cat']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "binary|drop=explicit|unknown=ignore|sparse=False",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['cat']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "binary|drop=explicit|unknown=ignore|sparse=True",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['cat']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "binary|drop=explicit|unknown=infrequent_if_exist|sparse=False",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['cat']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "binary|drop=explicit|unknown=infrequent_if_exist|sparse=True",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['cat']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "binary|drop=explicit|unknown=warn|sparse=False",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['cat']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "binary|drop=explicit|unknown=warn|sparse=True",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "ValueError: Samples [0] can not be inverted when drop=None and handle_unknown='error' because they contain all zeros",
+        "cause": "scikit-learn 1.6.1 handle_unknown='warn' behavior contradicts its documented infrequent_if_exist behavior",
+        "condition": "multi_category|drop=None|unknown=warn|sparse=False",
+        "error": "ValueError: Samples [0] can not be inverted when drop=None and handle_unknown='error' because they contain all zeros",
+        "expected": "['infrequent_sklearn']"
+      },
+      {
+        "actual": "ValueError: Samples [0] can not be inverted when drop=None and handle_unknown='error' because they contain all zeros",
+        "cause": "scikit-learn 1.6.1 handle_unknown='warn' behavior contradicts its documented infrequent_if_exist behavior",
+        "condition": "multi_category|drop=None|unknown=warn|sparse=True",
+        "error": "ValueError: Samples [0] can not be inverted when drop=None and handle_unknown='error' because they contain all zeros",
+        "expected": "['infrequent_sklearn']"
+      },
+      {
+        "actual": "['alpha']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "multi_category|drop=first|unknown=ignore|sparse=False",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['alpha']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "multi_category|drop=first|unknown=ignore|sparse=True",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['alpha']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "multi_category|drop=first|unknown=warn|sparse=False",
+        "error": null,
+        "expected": "['infrequent_sklearn']"
+      },
+      {
+        "actual": "['alpha']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "multi_category|drop=first|unknown=warn|sparse=True",
+        "error": null,
+        "expected": "['infrequent_sklearn']"
+      },
+      {
+        "actual": "ValueError: shape mismatch: value array of shape (1,3) could not be broadcast to indexing result of shape (1,)",
+        "cause": "scikit-learn 1.6.1 handle_unknown='warn' behavior contradicts its documented infrequent_if_exist behavior",
+        "condition": "multi_category|drop=if_binary|unknown=warn|sparse=False",
+        "error": "ValueError: shape mismatch: value array of shape (1,3) could not be broadcast to indexing result of shape (1,)",
+        "expected": "['infrequent_sklearn']"
+      },
+      {
+        "actual": "ValueError: shape mismatch: value array of shape (1,3) could not be broadcast to indexing result of shape (1,)",
+        "cause": "scikit-learn 1.6.1 handle_unknown='warn' behavior contradicts its documented infrequent_if_exist behavior",
+        "condition": "multi_category|drop=if_binary|unknown=warn|sparse=True",
+        "error": "ValueError: shape mismatch: value array of shape (1,3) could not be broadcast to indexing result of shape (1,)",
+        "expected": "['infrequent_sklearn']"
+      },
+      {
+        "actual": "['alpha']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "multi_category|drop=explicit|unknown=ignore|sparse=False",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['alpha']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "multi_category|drop=explicit|unknown=ignore|sparse=True",
+        "error": null,
+        "expected": "[None]"
+      },
+      {
+        "actual": "['alpha']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "multi_category|drop=explicit|unknown=warn|sparse=False",
+        "error": null,
+        "expected": "['infrequent_sklearn']"
+      },
+      {
+        "actual": "['alpha']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "multi_category|drop=explicit|unknown=warn|sparse=True",
+        "error": null,
+        "expected": "['infrequent_sklearn']"
+      },
+      {
+        "actual": "ValueError: Samples [0] can not be inverted when drop=None and handle_unknown='error' because they contain all zeros",
+        "cause": "scikit-learn 1.6.1 handle_unknown='warn' behavior contradicts its documented infrequent_if_exist behavior",
+        "condition": "multi_column|drop=None|unknown=warn|sparse=False",
+        "error": "ValueError: Samples [0] can not be inverted when drop=None and handle_unknown='error' because they contain all zeros",
+        "expected": "['infrequent_sklearn', 'infrequent_sklearn']"
+      },
+      {
+        "actual": "ValueError: Samples [0] can not be inverted when drop=None and handle_unknown='error' because they contain all zeros",
+        "cause": "scikit-learn 1.6.1 handle_unknown='warn' behavior contradicts its documented infrequent_if_exist behavior",
+        "condition": "multi_column|drop=None|unknown=warn|sparse=True",
+        "error": "ValueError: Samples [0] can not be inverted when drop=None and handle_unknown='error' because they contain all zeros",
+        "expected": "['infrequent_sklearn', 'infrequent_sklearn']"
+      },
+      {
+        "actual": "['blue', 'L']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "multi_column|drop=first|unknown=ignore|sparse=False",
+        "error": null,
+        "expected": "[None, None]"
+      },
+      {
+        "actual": "['blue', 'L']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "multi_column|drop=first|unknown=ignore|sparse=True",
+        "error": null,
+        "expected": "[None, None]"
+      },
+      {
+        "actual": "['blue', 'M']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "multi_column|drop=first|unknown=warn|sparse=False",
+        "error": null,
+        "expected": "['infrequent_sklearn', 'infrequent_sklearn']"
+      },
+      {
+        "actual": "['blue', 'M']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "multi_column|drop=first|unknown=warn|sparse=True",
+        "error": null,
+        "expected": "['infrequent_sklearn', 'infrequent_sklearn']"
+      },
+      {
+        "actual": "ValueError: shape mismatch: value array of shape (1,3) could not be broadcast to indexing result of shape (1,)",
+        "cause": "scikit-learn 1.6.1 handle_unknown='warn' behavior contradicts its documented infrequent_if_exist behavior",
+        "condition": "multi_column|drop=if_binary|unknown=warn|sparse=False",
+        "error": "ValueError: shape mismatch: value array of shape (1,3) could not be broadcast to indexing result of shape (1,)",
+        "expected": "['infrequent_sklearn', 'infrequent_sklearn']"
+      },
+      {
+        "actual": "ValueError: shape mismatch: value array of shape (1,3) could not be broadcast to indexing result of shape (1,)",
+        "cause": "scikit-learn 1.6.1 handle_unknown='warn' behavior contradicts its documented infrequent_if_exist behavior",
+        "condition": "multi_column|drop=if_binary|unknown=warn|sparse=True",
+        "error": "ValueError: shape mismatch: value array of shape (1,3) could not be broadcast to indexing result of shape (1,)",
+        "expected": "['infrequent_sklearn', 'infrequent_sklearn']"
+      },
+      {
+        "actual": "['blue', 'M']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "multi_column|drop=explicit|unknown=ignore|sparse=False",
+        "error": null,
+        "expected": "[None, None]"
+      },
+      {
+        "actual": "['blue', 'M']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "multi_column|drop=explicit|unknown=ignore|sparse=True",
+        "error": null,
+        "expected": "[None, None]"
+      },
+      {
+        "actual": "['blue', 'M']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "multi_column|drop=explicit|unknown=warn|sparse=False",
+        "error": null,
+        "expected": "['infrequent_sklearn', 'infrequent_sklearn']"
+      },
+      {
+        "actual": "['blue', 'M']",
+        "cause": "Observed scikit-learn output differs from the documented unknown-category result.",
+        "condition": "multi_column|drop=explicit|unknown=warn|sparse=True",
+        "error": null,
+        "expected": "['infrequent_sklearn', 'infrequent_sklearn']"
+      }
+    ],
+    "unexpected_failures": []
+  },
+  "metadata": {
+    "baseline_version": "CP1-baseline-1.0.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "planned_conditions": 96,
+    "python": "3.11.15",
+    "scikit_learn": "1.6.1",
+    "scipy": "1.14.1",
+    "seed": 20261102
+  },
+  "metrics": {
+    "ambiguity_detection_recall_pct": {
+      "definition": "Oracle-ambiguous cells flagged by the existing detector, evaluated for handle_unknown='ignore'.",
+      "denominator": 36,
+      "failed_conditions": [],
+      "numerator": 36,
+      "sample_count": 36,
+      "unit": "%",
+      "value": 100.0
+    },
+    "execution_time_seconds": {
+      "definition": "Wall-clock time for all planned matrix conditions.",
+      "denominator": null,
+      "failed_conditions": [
+        "binary|drop=first|unknown=ignore|sparse=False",
+        "binary|drop=first|unknown=ignore|sparse=True",
+        "binary|drop=first|unknown=infrequent_if_exist|sparse=False",
+        "binary|drop=first|unknown=infrequent_if_exist|sparse=True",
+        "binary|drop=first|unknown=warn|sparse=False",
+        "binary|drop=first|unknown=warn|sparse=True",
+        "binary|drop=if_binary|unknown=ignore|sparse=False",
+        "binary|drop=if_binary|unknown=ignore|sparse=True",
+        "binary|drop=if_binary|unknown=infrequent_if_exist|sparse=False",
+        "binary|drop=if_binary|unknown=infrequent_if_exist|sparse=True",
+        "binary|drop=if_binary|unknown=warn|sparse=False",
+        "binary|drop=if_binary|unknown=warn|sparse=True",
+        "binary|drop=explicit|unknown=ignore|sparse=False",
+        "binary|drop=explicit|unknown=ignore|sparse=True",
+        "binary|drop=explicit|unknown=infrequent_if_exist|sparse=False",
+        "binary|drop=explicit|unknown=infrequent_if_exist|sparse=True",
+        "binary|drop=explicit|unknown=warn|sparse=False",
+        "binary|drop=explicit|unknown=warn|sparse=True",
+        "multi_category|drop=None|unknown=warn|sparse=False",
+        "multi_category|drop=None|unknown=warn|sparse=True",
+        "multi_category|drop=first|unknown=ignore|sparse=False",
+        "multi_category|drop=first|unknown=ignore|sparse=True",
+        "multi_category|drop=first|unknown=warn|sparse=False",
+        "multi_category|drop=first|unknown=warn|sparse=True",
+        "multi_category|drop=if_binary|unknown=warn|sparse=False",
+        "multi_category|drop=if_binary|unknown=warn|sparse=True",
+        "multi_category|drop=explicit|unknown=ignore|sparse=False",
+        "multi_category|drop=explicit|unknown=ignore|sparse=True",
+        "multi_category|drop=explicit|unknown=warn|sparse=False",
+        "multi_category|drop=explicit|unknown=warn|sparse=True",
+        "multi_column|drop=None|unknown=warn|sparse=False",
+        "multi_column|drop=None|unknown=warn|sparse=True",
+        "multi_column|drop=first|unknown=ignore|sparse=False",
+        "multi_column|drop=first|unknown=ignore|sparse=True",
+        "multi_column|drop=first|unknown=warn|sparse=False",
+        "multi_column|drop=first|unknown=warn|sparse=True",
+        "multi_column|drop=if_binary|unknown=warn|sparse=False",
+        "multi_column|drop=if_binary|unknown=warn|sparse=True",
+        "multi_column|drop=explicit|unknown=ignore|sparse=False",
+        "multi_column|drop=explicit|unknown=ignore|sparse=True",
+        "multi_column|drop=explicit|unknown=warn|sparse=False",
+        "multi_column|drop=explicit|unknown=warn|sparse=True"
+      ],
+      "numerator": 0.701566,
+      "sample_count": 96,
+      "unit": "seconds",
+      "value": 0.701566
+    },
+    "false_ambiguity_rate_pct": {
+      "definition": "Oracle-unambiguous cells incorrectly flagged by the existing detector, evaluated for handle_unknown='ignore'.",
+      "denominator": 84,
+      "failed_conditions": [],
+      "numerator": 0,
+      "sample_count": 84,
+      "unit": "%",
+      "value": 0.0
+    },
+    "known_category_round_trip_accuracy_pct": {
+      "definition": "Known, non-grouped category cells decoded to their original input labels.",
+      "denominator": 304,
+      "failed_conditions": [],
+      "numerator": 304,
+      "sample_count": 304,
+      "unit": "%",
+      "value": 100.0
+    },
+    "memory_consumption_bytes": {
+      "definition": "Peak traced Python allocation while running the complete matrix; excludes native allocations and process RSS.",
+      "denominator": null,
+      "failed_conditions": [
+        "binary|drop=first|unknown=ignore|sparse=False",
+        "binary|drop=first|unknown=ignore|sparse=True",
+        "binary|drop=first|unknown=infrequent_if_exist|sparse=False",
+        "binary|drop=first|unknown=infrequent_if_exist|sparse=True",
+        "binary|drop=first|unknown=warn|sparse=False",
+        "binary|drop=first|unknown=warn|sparse=True",
+        "binary|drop=if_binary|unknown=ignore|sparse=False",
+        "binary|drop=if_binary|unknown=ignore|sparse=True",
+        "binary|drop=if_binary|unknown=infrequent_if_exist|sparse=False",
+        "binary|drop=if_binary|unknown=infrequent_if_exist|sparse=True",
+        "binary|drop=if_binary|unknown=warn|sparse=False",
+        "binary|drop=if_binary|unknown=warn|sparse=True",
+        "binary|drop=explicit|unknown=ignore|sparse=False",
+        "binary|drop=explicit|unknown=ignore|sparse=True",
+        "binary|drop=explicit|unknown=infrequent_if_exist|sparse=False",
+        "binary|drop=explicit|unknown=infrequent_if_exist|sparse=True",
+        "binary|drop=explicit|unknown=warn|sparse=False",
+        "binary|drop=explicit|unknown=warn|sparse=True",
+        "multi_category|drop=None|unknown=warn|sparse=False",
+        "multi_category|drop=None|unknown=warn|sparse=True",
+        "multi_category|drop=first|unknown=ignore|sparse=False",
+        "multi_category|drop=first|unknown=ignore|sparse=True",
+        "multi_category|drop=first|unknown=warn|sparse=False",
+        "multi_category|drop=first|unknown=warn|sparse=True",
+        "multi_category|drop=if_binary|unknown=warn|sparse=False",
+        "multi_category|drop=if_binary|unknown=warn|sparse=True",
+        "multi_category|drop=explicit|unknown=ignore|sparse=False",
+        "multi_category|drop=explicit|unknown=ignore|sparse=True",
+        "multi_category|drop=explicit|unknown=warn|sparse=False",
+        "multi_category|drop=explicit|unknown=warn|sparse=True",
+        "multi_column|drop=None|unknown=warn|sparse=False",
+        "multi_column|drop=None|unknown=warn|sparse=True",
+        "multi_column|drop=first|unknown=ignore|sparse=False",
+        "multi_column|drop=first|unknown=ignore|sparse=True",
+        "multi_column|drop=first|unknown=warn|sparse=False",
+        "multi_column|drop=first|unknown=warn|sparse=True",
+        "multi_column|drop=if_binary|unknown=warn|sparse=False",
+        "multi_column|drop=if_binary|unknown=warn|sparse=True",
+        "multi_column|drop=explicit|unknown=ignore|sparse=False",
+        "multi_column|drop=explicit|unknown=ignore|sparse=True",
+        "multi_column|drop=explicit|unknown=warn|sparse=False",
+        "multi_column|drop=explicit|unknown=warn|sparse=True"
+      ],
+      "numerator": 361538,
+      "sample_count": 96,
+      "unit": "bytes",
+      "value": 361538
+    },
+    "unknown_category_misdecode_rate_pct": {
+      "definition": "Unknown cells decoded exactly as the expected dropped known label under handle_unknown='ignore', among transformable unknown cells with a dropped category.",
+      "denominator": 18,
+      "failed_conditions": [
+        "binary|drop=first|unknown=ignore|sparse=False",
+        "binary|drop=first|unknown=ignore|sparse=True",
+        "binary|drop=if_binary|unknown=ignore|sparse=False",
+        "binary|drop=if_binary|unknown=ignore|sparse=True",
+        "binary|drop=explicit|unknown=ignore|sparse=False",
+        "binary|drop=explicit|unknown=ignore|sparse=True",
+        "multi_category|drop=first|unknown=ignore|sparse=False",
+        "multi_category|drop=first|unknown=ignore|sparse=True",
+        "multi_category|drop=explicit|unknown=ignore|sparse=False",
+        "multi_category|drop=explicit|unknown=ignore|sparse=True",
+        "multi_column|drop=first|unknown=ignore|sparse=False",
+        "multi_column|drop=first|unknown=ignore|sparse=True",
+        "multi_column|drop=explicit|unknown=ignore|sparse=False",
+        "multi_column|drop=explicit|unknown=ignore|sparse=True"
+      ],
+      "numerator": 18,
+      "sample_count": 18,
+      "unit": "%",
+      "value": 100.0
+    }
+  },
+  "resource_profile": {
+    "memory_scope": "tracemalloc Python allocations; excludes native NumPy/SciPy/scikit-learn allocations and process RSS",
+    "peak_traced_python_bytes": 361538,
+    "wall_clock_seconds": 0.701566
+  },
+  "summary_metrics": {
+    "condition_coverage_pct": {
+      "denominator": 96,
+      "numerator": 96,
+      "value": 100.0
+    },
+    "documented_unknown_policy_conformance_pct": {
+      "denominator": 128,
+      "numerator": 74,
+      "value": 57.8125
+    }
+  }
+}
